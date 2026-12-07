@@ -11,7 +11,8 @@ export const now = {
           note: `[[Trying to figure out quantum realms ig!!]]`,
         },
         {
-          title: `[[A second subject]]`,
+          title: `[[German On Duolingo]]`,
+          note: `[[178 Day streak and Running!]]`,
         },
       ],
     },
@@ -28,12 +29,12 @@ export const now = {
       label: `Reading`,
       items: [
         {
-          title: `[[Book title]]`,
-          note: `[[Author]]`,
+          title: `1984`,
+          note: `[[George Orwell]]`,
         },
         {
-          title: `[[Paper, article or book]]`,
-          note: `[[Author / source]]`,
+          title: `[[লাল সন্ত্রাস]]`,
+          note: `[[মহিউদ্দিন আহমেদ]]`,
         },
       ],
     },
@@ -44,7 +45,7 @@ export const now = {
           title: `[[An idea or question on your mind]]`,
         },
         {
-          title: `[[The next place you want to travel to]]`,
+          title: `[[Nepal]]`,
         },
       ],
     },
