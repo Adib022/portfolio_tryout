@@ -7,8 +7,8 @@ export const now = {
       label: `Learning`,
       items: [
         {
-          title: `[[A subject you’re studying]]`,
-          note: `[[e.g. a course, a textbook, a skill]]`,
+          title: `[[Molecular Dynamics Simulation using LAAMPS]]`,
+          note: `[[Trying to figure out quantum realms ig!!]]`,
         },
         {
           title: `[[A second subject]]`,
