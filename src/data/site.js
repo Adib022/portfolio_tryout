@@ -3,7 +3,7 @@ export const site = {
   firstName: `Sadman`,
   lastName: `Adib`,
   initials: `SA`,
-  url: `https://your-domain.com`,
+  url: `https://portfolioadib-two.vercel.app/`,
   role: `Mechanical Engineering undergraduate`,
   institution: `Bangladesh University of Engineering and Technology`,
   institutionShort: `BUET`,
@@ -13,7 +13,7 @@ export const site = {
   timeZone: `Asia/Dhaka`,
   intro: `Mechanical engineering undergraduate at BUET — building things that fly, simulating things that flow, and travelling whenever I can to see how the rest of the world works.`,
   description: `Mohammed Sadman Adib — Mechanical Engineering undergraduate at BUET. Projects in autonomous UAVs and computational fluid dynamics, travel writing, and notes on what I’m learning now.`,
-  email: `you@example.com`,
+  email: `2210044@me.buet.ac.bd`,
   socials: [
     {
       label: `GitHub`,
