@@ -7,12 +7,12 @@ export const now = {
       label: `Learning`,
       items: [
         {
-          title: `[[Molecular Dynamics Simulation using LAAMPS]]`,
-          note: `[[Trying to figure out quantum realms ig!!]]`,
+          title: `Molecular Dynamics Simulation using LAAMPS`,
+          note: `Trying to figure out quantum realms ig!!`,
         },
         {
-          title: `[[German On Duolingo]]`,
-          note: `[[178 Day streak and Running!]]`,
+          title: `German On Duolingo`,
+          note: `178 Day streak and Running!`,
         },
       ],
     },
@@ -20,8 +20,8 @@ export const now = {
       label: `Building`,
       items: [
         {
-          title: `[[What you’re working on right now]]`,
-          note: `[[One line on where it stands]]`,
+          title: `What you’re working on right now`,
+          note: `One line on where it stands`,
         },
       ],
     },
@@ -30,11 +30,11 @@ export const now = {
       items: [
         {
           title: `1984`,
-          note: `[[George Orwell]]`,
+          note: `George Orwell`,
         },
         {
-          title: `[[লাল সন্ত্রাস]]`,
-          note: `[[মহিউদ্দিন আহমেদ]]`,
+          title: `লাল সন্ত্রাস`,
+          note: `মহিউদ্দিন আহমেদ`,
         },
       ],
     },
