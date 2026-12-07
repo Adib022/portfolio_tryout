@@ -14,10 +14,6 @@ export const projects = [
     cover: {
       src: `/images/projects/skysentinel/skysentinel.jpg`,
       alt: `The SkySentinel UAV`,
-      caption: `The aircraft during one of its  test flights`,
-      ratio: `16 / 9`,
-},`,
-      alt: `The SkySentinel UAV`,
       caption: `The aircraft — add a photo from a test flight`,
       ratio: `16 / 9`,
     },
@@ -58,19 +54,19 @@ export const projects = [
     ],
     gallery: [
       {
-        src: `/images/projects/skysentinel/Poster.jpg,`, 
+        src: `/images/projects/skysentinel/Poster.jpg`, 
         alt: `SkySentinel during assembly`,
         caption: `Poster for final Showcase`,
         ratio: `4 / 5`,
       },
       {
-        src: `/images/projects/skysentinel/assembly.jpg,`,
+        src: `/images/projects/skysentinel/assembly.jpg`,
         alt: `Onboard view with a detected person outlined`,
         caption: `Onboard camera view with detections`,
         ratio: `4 / 5`,
       },
       {
-        src: `/images/projects/skysentinel/map.jpg,`,
+        src: `/images/projects/skysentinel/map.jpg`,
         alt: `Ground-station map showing localized detections`,
         caption: `Localized detections on the map`,
         ratio: `16 / 9`,
