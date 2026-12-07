@@ -8,8 +8,8 @@ export const projects = [
     category: `Robotics · UAV`,
     year: `2026`,
     status: `ME 366 course project`,
-    role: `[[onboard vision, System Building, Testing and Stabilization]]`,
-    team: `[[Md Mobin Al Nahian, Neelima Rahman, Tanvir Ahmed Zisan]]`,
+    role: `onboard vision, System Building, Testing and Stabilization`,
+    team: `Md Mobin Al Nahian, Neelima Rahman, Tanvir Ahmed Zisan`,
     summary: `SkySentinel is an unmanned aerial vehicle built to find people quickly from the air. It patrols an area, detects humans in its camera feed, projects each detection to a position on the ground, and verifies identity with face recognition at close range. It was built for ME 366 at BUET.`,
     cover: {
       src: `/images/projects/skysentinel/skysentinel.jpg`,
