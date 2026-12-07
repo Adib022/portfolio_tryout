@@ -12,7 +12,7 @@ export const projects = [
     team: `Md Mobin Al Nahian, Neelima Rahman, Tanvir Ahmed Zisan`,
     summary: `SkySentinel is an unmanned aerial vehicle built to find people quickly from the air. It patrols an area, detects humans in its camera feed, projects each detection to a position on the ground, and verifies identity with face recognition at close range. It was built for ME 366 at BUET.`,
     cover: {
-      src: `/images/projects/skysentinel/Skysentinel.jpg`,
+      src: `/images/skysentinel/Skysentinel.jpg`,
       alt: `The SkySentinel UAV`,
       caption: `The aircraft — add a photo from a test flight`,
       ratio: `16 / 9`,
@@ -54,19 +54,19 @@ export const projects = [
     ],
     gallery: [
       {
-        src: `/images/projects/skysentinel/Poster.jpg`, 
+        src: `/images/skysentinel/Poster.jpg`, 
         alt: `SkySentinel during assembly`,
         caption: `Poster for final Showcase`,
         ratio: `4 / 5`,
       },
       {
-        src: `/images/projects/skysentinel/assembly.jpg`,
+        src: `/images/skysentinel/assembly.jpg`,
         alt: `Onboard view with a detected person outlined`,
         caption: `Onboard camera view with detections`,
         ratio: `4 / 5`,
       },
       {
-        src: `/images/projects/skysentinel/map.jpg`,
+        src: `/images/skysentinel/map.jpg`,
         alt: `Ground-station map showing localized detections`,
         caption: `Localized detections on the map`,
         ratio: `16 / 9`,
