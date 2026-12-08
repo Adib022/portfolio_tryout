@@ -54,7 +54,7 @@ export const projects = [
     ],
     gallery: [
       {
-        src: `/images/skysentinel/Poster.jpg`, 
+        //src: `/images/skysentinel/P.jpg`, 
         alt: `SkySentinel during assembly`,
         caption: `Poster for final Showcase`,
         ratio: `4 / 5`,
