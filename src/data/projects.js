@@ -66,7 +66,7 @@ export const projects = [
         ratio: `4 / 5`,
       },
       {
-        src: `/images/skysentinel/map.jpg`,
+        src: `/images/skysentinel/Poster.jpg`,
         alt: `Ground-station map showing localized detections`,
         caption: `Localized detections on the map`,
         ratio: `16 / 9`,
