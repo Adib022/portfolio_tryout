@@ -15,7 +15,7 @@ export const projects = [
       src: `public/images/projects/cd-nozzle/Skysentinel.jpg`,
       alt: `The SkySentinel UAV`,
       caption: `The aircraft — add a photo from a test flight`,
-      //ratio: `16 / 9`,
+      ratio: `16 / 9`,
     },
     figures: [
       {
