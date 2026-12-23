@@ -1,4 +1,4 @@
-// Every markdown file in src/content/journal becomes a journal entry (README.md is ignored).
+// Keep sample entries out of navigation, listings and direct article routes.
 const journalFiles = import.meta.glob("../content/journal/*.md", {
   query: "?raw",
   import: "default",
@@ -39,7 +39,7 @@ export function parseJournalFile(e, t) {
 
 export const articles = Object.entries(journalFiles)
   .map(([e, t]) => parseJournalFile(e, t))
-  .filter((e) => e !== null)
+  .filter((entry) => entry && !entry.sample)
   .sort((e, t) => t.date.localeCompare(e.date));
 
 export const getArticle = (e) => articles.find((t) => t.slug === e);

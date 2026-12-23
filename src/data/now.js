@@ -1,42 +1,15 @@
 export const now = {
-  updated: `2026-12-07`,
-  location: `Dhaka`,
-  intro: `A snapshot of what has my attention this season — in the classroom, at the workbench and on the bookshelf.`,
-  groups: [
+  updated: "2026-12-07",
+  learning: [
     {
-      label: `Learning`,
-      items: [
-        {
-          title: `Molecular Dynamics Simulation using LAAMPS`,
-          note: `Trying to figure out quantum realms ig!!`,
-        },
-        {
-          title: `German On Duolingo`,
-          note: `178 Day streak and Running!`,
-        },
-      ],
+      title: "Molecular dynamics",
+      note: "Simulating particles in LAMMPS",
+      art: "atom",
     },
-    {
-      label: `Building`,
-      items: [
-        {
-          title: `What you’re working on right now`,
-          note: `One line on where it stands`,
-        },
-      ],
-    },
-    {
-      label: `Reading`,
-      items: [
-        {
-          title: `1984`,
-          note: `George Orwell`,
-        },
-        {
-          title: `লাল সন্ত্রাস`,
-          note: `মহিউদ্দিন আহমেদ`,
-        },
-      ],
-    },
+    { title: "German", note: "178 days on Duolingo", art: "german" },
+  ],
+  reading: [
+    { title: "1984", author: "George Orwell", lang: "en" },
+    { title: "লাল সন্ত্রাস", author: "মহিউদ্দিন আহমেদ", lang: "bn" },
   ],
 };

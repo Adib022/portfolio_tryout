@@ -13,7 +13,11 @@ export function useHashScroll() {
         let n = document.getElementById(decodeURIComponent(e.slice(1)));
         n
           ? n.scrollIntoView({
-              behavior: t ? `smooth` : `auto`,
+              behavior:
+                t &&
+                !window.matchMedia("(prefers-reduced-motion: reduce)").matches
+                  ? `smooth`
+                  : `auto`,
               block: `start`,
             })
           : a++ < 120 && (i = requestAnimationFrame(o));

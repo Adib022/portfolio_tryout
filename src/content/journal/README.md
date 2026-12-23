@@ -1,8 +1,7 @@
 <!-- This file is ignored by the site. -->
 # Journal entries
 
-Every `.md` file in this folder (except this README) becomes an article at
-`/journal/<file-name>`. Start each file with a front-matter block:
+Published entries appear at `/#/journal/<file-name>`. The site skips this README and entries marked `sample: true`. The Journal menu and homepage preview appear when the first entry is published. Start each file with a front-matter block:
 
 ```
 ---

@@ -6,36 +6,18 @@ import {
   useMotionValueEvent,
   useScroll,
 } from "framer-motion";
+import { articles } from "../lib/journal";
+import { pad2 } from "../lib/utils";
 import { site } from "../data/site";
 import { LocalClock } from "./LocalClock";
 
 export const navItems = [
-  {
-    label: `Work`,
-    to: `/#work`,
-    index: `01`,
-  },
-  {
-    label: `About`,
-    to: `/#about`,
-    index: `02`,
-  },
-  {
-    label: `Journal`,
-    to: `/journal`,
-    index: `03`,
-  },
-  {
-    label: `Now`,
-    to: `/#now`,
-    index: `04`,
-  },
-  {
-    label: `Contact`,
-    to: `#contact`,
-    index: `05`,
-  },
-];
+  { label: "Work", to: "/#work" },
+  { label: "About", to: "/#about" },
+  ...(articles.length ? [{ label: "Journal", to: "/journal" }] : []),
+  { label: "Now", to: "/#now" },
+  { label: "Contact", to: "#contact" },
+].map((item, index) => ({ ...item, index: pad2(index + 1) }));
 
 export const easeHeader = [0.16, 1, 0.3, 1];
 

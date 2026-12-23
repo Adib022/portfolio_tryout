@@ -36,22 +36,15 @@ export const site = {
 };
 
 export const about = {
-  statement: `I study how things move, fly, flow and fail — and I’m happiest when an answer needs a little of everything: a sketch, some code, and a test that doesn’t work the first time.`,
   paragraphs: [
-    `I’m an undergraduate in Mechanical Engineering at BUET, in Dhaka. Most of my week goes into the fundamentals — mechanics, thermodynamics, fluids, design — and most of my spare time goes into finding out what those fundamentals look like when you actually try to build something with them.`,
-    `That has pulled me toward robotics and autonomous systems, toward simulation and computational tools, and toward small research questions that begin with “I wonder what happens if…”. Some of it works. More of it teaches me something first.`,
-    `Outside engineering, I travel. New places reset the way I look at ordinary things — how a city moves, how a bridge carries a road, how people solve the same problems differently — and writing about them afterwards is how I make sense of it all.`,
+    "At BUET, I study mechanics, fluids and design. I like projects where I can sketch an idea, model it in code and find out what I missed on the first test.",
+    "When I travel, I notice how cities move and how bridges carry roads. I write about those details so I remember them when I get home.",
   ],
-  portrait: {
-    src: ``,
-    alt: `Portrait of Mohammed Sadman Adib`,
-    caption: ``,
-  },
   education: [
     {
       period: `2023 — present`,
       title: `Bangladesh University of Engineering and Technology (BUET)`,
-      detail: `B.Sc. in Mechanical Engineering — undergraduate, in progress`,
+      detail: `B.Sc. in Mechanical Engineering`,
       notes: ``,
     },
     {
@@ -98,20 +91,28 @@ export const about = {
   toolkit: [`SOLIDWORKS`, `ANSYS Fluent`, `MATLAB`, `Python`, `C`],
   interests: [
     {
-      title: `Engineering & robotics`,
-      text: `Machines that sense and respond — aerial robotics, mechanisms, and the control systems that hold them together.`,
+      art: "drone",
+      color: "#74ead4",
+      title: "Robotics",
+      text: "How does a drone turn what its camera sees into a decision about where to fly?",
     },
     {
-      title: `Research & experimentation`,
-      text: `Asking small, precise questions and designing honest ways to answer them.`,
+      art: "atom",
+      color: "#b6a1ff",
+      title: "Research",
+      text: "I like turning a small question into a test and figuring out which measurements will answer it.",
     },
     {
-      title: `Programming & computation`,
-      text: `Code as an engineering instrument: for simulation, data, automation and the occasional tool that saves an afternoon.`,
+      art: "mesh",
+      color: "#7acbff",
+      title: "Computation",
+      text: "I use code to simulate fluid flow, make sense of data and automate repetitive tasks.",
     },
     {
-      title: `Travel & writing`,
-      text: `New places, long journeys and the notes I write about them — the slower ways of noticing things.`,
+      art: "globe",
+      color: "#ffbc74",
+      title: "Travel & writing",
+      text: "I collect notes on long journeys, especially on the different ways people solve everyday problems.",
     },
   ],
   philosophy: {

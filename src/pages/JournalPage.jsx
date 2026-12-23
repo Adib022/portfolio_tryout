@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { useMeta } from "../lib/useMeta";
@@ -31,6 +32,19 @@ function JournalPage() {
         articles.filter((t) => t.category === e).length,
       ]),
     );
+  if (!articles.length) {
+    return (
+      <div className="frame py-36">
+        <h1 className="text-headline font-medium tracking-tight">Journal</h1>
+        <p className="mt-6 mb-4 text-lg text-fg-soft">
+          No published entries yet.
+        </p>
+        <Link className="link-line text-signal" to="/#work">
+          Explore my projects
+        </Link>
+      </div>
+    );
+  }
   return (
     <div className="pt-28 md:pt-32">
       <header className="frame">
