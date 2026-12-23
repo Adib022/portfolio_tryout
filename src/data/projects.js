@@ -14,7 +14,7 @@ export const projects = [
     cover: {
       src: `/images/projects/cd-nozzle/Skysentinel.jpg`,
       alt: `The SkySentinel UAV`,
-      caption: `The aircraft — add a photo from a test flight`,
+      caption: `SkySentinel UAV`,
       ratio: `16 / 9`,
     },
     figures: [
@@ -40,7 +40,7 @@ export const projects = [
       `Moving from simulation to real flight changed the camera setup. The exposure is forced short so that someone 12 m below a drone doing 2.5 m/s isn’t smeared across several pixels. White balance is locked to daylight so it stops hunting between grass and tarmac. Focus is fixed — at infinity for patrol, at about 3 m for identification — because continuous autofocus produced runs of blurred frames. The detector also times itself on start-up, so the patrol logic can choose a speed and confirmation count the model can keep up with.`,
     ],
     contribution: [
-      `[[Describe your part. If you wrote the onboard vision module in the repository — camera control, human detection and face verification — say so here, and mention anything else you worked on: airframe, flight control, testing.]]`,
+      `I worked on onboard vision, system integration, testing and stabilization.`,
     ],
     tools: [
       `Python`,
@@ -54,31 +54,16 @@ export const projects = [
     ],
     gallery: [
       {
-        //src: `/images/skysentinel/P.jpg`, 
-        alt: `SkySentinel during assembly`,
-        caption: `Poster for final Showcase`,
-        ratio: `4 / 5`,
-      },
-      {
-        src: `/images/skysentinel/assembly.jpg`,
-        alt: `Onboard view with a detected person outlined`,
-        caption: `Onboard camera view with detections`,
-        ratio: `4 / 5`,
-      },
-      {
         src: `/images/projects/cd-nozzle/Poster.jpg`,
-        alt: `Ground-station map showing localized detections`,
-        caption: `Poster for final Showcase`,
-        ratio: `16 / 9`,
+        alt: `SkySentinel showcase poster`,
+        caption: `SkySentinel final showcase`,
+        ratio: `3 / 2`,
       },
-      ],
+    ],
     outcomes: [
       `The repository contains the flight build of the vision module, adapted from an earlier simulation build for outdoor conditions.`,
-      `[[Add what happened in testing — flights flown, detection range, localization accuracy, course result. Only include what you measured.]]`,
     ],
-    learnings: [
-      `[[What the project taught you — e.g. why camera settings that work indoors fail outdoors, or why timing matters as much as model accuracy.]]`,
-    ],
+    learnings: [],
     links: [
       {
         label: `Source code on GitHub`,
@@ -157,9 +142,7 @@ export const projects = [
       `The flow accelerates through the throat to a peak of about 846 m/s, and static pressure drops from 500 kPa at the inlet to a minimum of about 21.4 kPa.`,
       `The contours show a shock structure forming in the diverging section, where the expanding flow meets the higher back-pressure at the outlet.`,
     ],
-    learnings: [
-      `[[What you learned — e.g. how the computed results compared with isentropic-flow theory.]]`,
-    ],
+    learnings: [],
     links: [
       {
         label: `Case files and README on GitHub`,
@@ -217,27 +200,12 @@ export const projects = [
       `ANSYS SpaceClaim`,
       `ANSYS Meshing`,
     ],
-    gallery: [
-      {
-        src: ``,
-        alt: `Mach-number contour through the nozzle`,
-        caption: `Mach number`,
-        ratio: `11 / 5`,
-      },
-      {
-        src: ``,
-        alt: `Close-up of particle tracks at the throat`,
-        caption: `Particle tracks near the throat`,
-        ratio: `11 / 5`,
-      },
-    ],
+    gallery: [],
     outcomes: [
       `The gas reaches a maximum Mach number of 3.42 and a peak velocity of 920 m/s. The reported Mach number at the throat is 1.38.`,
       `The droplets reach at most 612 m/s, against the gas’s 920 m/s; the slowest tracked droplets move at 61.2 m/s. Static pressure falls from 1.8 MPa to a minimum of 26.3 kPa.`,
     ],
-    learnings: [
-      `[[What you learned — e.g. why the droplets lag the gas, and how residence time depends on droplet size.]]`,
-    ],
+    learnings: [],
     links: [
       {
         label: `Case files and README on GitHub`,

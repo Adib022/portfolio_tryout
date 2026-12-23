@@ -4,29 +4,29 @@
 @import "@fontsource-variable/jetbrains-mono";
 
 @theme {
-    --font-sans: "Inter Tight Variable", ui-sans-serif, system-ui, sans-serif;
-    --font-mono:
-      "JetBrains Mono Variable", ui-monospace, SFMono-Regular, monospace;
-    --color-ground: #0e0e0c;
-    --color-raised: #181816;
-    --color-fg: #ece8df;
-    --color-fg-soft: #b3afa5;
-    --color-mute: #87837a;
-    --color-line: #ece8df21;
-    --color-signal: #f26a2e;
-    --color-night: #060605;
-    --font-display:
-      "Archivo Variable", "Inter Tight Variable", ui-sans-serif, system-ui,
-      sans-serif;
-    --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
-    --text-display: clamp(4.25rem, 16.5vw, 17rem);
-    --text-display--line-height: 0.82;
-    --text-headline: clamp(2.75rem, 7.2vw, 7.5rem);
-    --text-headline--line-height: 0.92;
-    --text-title: clamp(2rem, 4.2vw, 4rem);
-    --text-title--line-height: 1;
-    --text-lede: clamp(1.5rem, 2.6vw, 2.5rem);
-    --text-lede--line-height: 1.12;
+  --font-sans: "Inter Tight Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono:
+    "JetBrains Mono Variable", ui-monospace, SFMono-Regular, monospace;
+  --color-ground: #0a1016;
+  --color-raised: #141f29;
+  --color-fg: #f1f6fa;
+  --color-fg-soft: #bccbd5;
+  --color-mute: #95aab8;
+  --color-line: #ece8df21;
+  --color-signal: #66edcf;
+  --color-night: #0a1016;
+  --font-display:
+    "Archivo Variable", "Inter Tight Variable", ui-sans-serif, system-ui,
+    sans-serif;
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --text-display: clamp(4.25rem, 16.5vw, 17rem);
+  --text-display--line-height: 0.82;
+  --text-headline: clamp(2.75rem, 5.2vw, 5rem);
+  --text-headline--line-height: 0.92;
+  --text-title: clamp(2rem, 3.3vw, 3.5rem);
+  --text-title--line-height: 1;
+  --text-lede: clamp(1.5rem, 2.6vw, 2.5rem);
+  --text-lede--line-height: 1.12;
 }
 
 @layer base {
@@ -108,8 +108,8 @@
     color: var(--color-signal);
     -webkit-box-decoration-break: clone;
     box-decoration-break: clone;
-    background: #f26a2e1a;
-    border-bottom: 1px dashed #f26a2e99;
+    background: #66edcf1a;
+    border-bottom: 1px dashed #66edcf99;
     border-radius: 2px;
     padding: 0 0.25em;
     font-size: 0.82em;
@@ -280,4 +280,127 @@
 .article hr:after {
   content: "⁂";
   color: var(--color-mute);
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  align-items: center;
+  gap: 4%;
+  padding-top: clamp(130px, 11vw, 190px);
+  padding-bottom: 6vw;
+}
+.intro .eyebrow,
+.intro h1 span,
+header nav .font-mono {
+  color: var(--color-signal);
+}
+.intro h1 {
+  font-size: clamp(5rem, 9vw, 9rem);
+  line-height: 0.9;
+  letter-spacing: -0.065em;
+  font-weight: 620;
+  margin: 28px 0;
+}
+.summary {
+  max-width: 42ch;
+  font-size: clamp(1.1rem, 1.5vw, 1.35rem);
+  line-height: 1.58;
+  color: var(--color-fg-soft);
+}
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 32px;
+}
+.actions a {
+  border: 1px solid #43535b;
+  border-radius: 99px;
+  padding: 13px 22px;
+  font-weight: 550;
+  transition: transform 0.25s;
+}
+.actions a:first-child,
+header a span:first-child.grid {
+  background: var(--color-signal);
+  color: #081515;
+  border-color: transparent;
+}
+.actions a:hover {
+  transform: translateY(-3px);
+  border-color: var(--color-signal);
+}
+.drawing {
+  display: block;
+  text-align: center;
+  background: radial-gradient(ellipse, #113337, transparent 71%);
+}
+.drawing > svg {
+  mask-image: radial-gradient(ellipse, black 52%, transparent 75%);
+  transition: transform 0.65s;
+}
+.drawing:hover svg {
+  transform: scale(1.04);
+}
+.drawing .eyebrow {
+  color: var(--color-mute);
+}
+header {
+  background: #0a1016ed;
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--color-line);
+}
+.frame {
+  max-width: 1440px;
+  padding-inline: clamp(20px, 6vw, 90px);
+}
+.eyebrow {
+  font-size: 0.75rem;
+}
+section[id] {
+  padding-top: clamp(64px, 8vw, 128px);
+}
+#work {
+  padding-top: 24px;
+}
+figure > div {
+  border-radius: 12px;
+}
+@media (max-width: 1023px) {
+  header nav ul {
+    gap: 14px !important;
+  }
+  header nav .font-mono {
+    display: none;
+  }
+  .actions a {
+    padding: 12px 16px;
+    font-size: 14px;
+  }
+}
+@media (max-width: 767px) {
+  .intro {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding-block: 112px 36px;
+  }
+  .intro h1 {
+    font-size: 22vw;
+    margin: 20px 0;
+  }
+  .actions {
+    margin-top: 22px;
+  }
+  .eyebrow {
+    font-size: 0.68rem;
+  }
+  .drawing > svg {
+    max-height: 300px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .drawing > svg,
+  .actions a {
+    transition: none;
+  }
 }

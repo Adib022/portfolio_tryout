@@ -1,7 +1,7 @@
 import { Reveal } from "../components/Reveal";
 import { Placeholder } from "../components/Placeholder";
 import { SectionRule } from "../components/SectionRule";
-import { about } from "../data/site";
+import { about, site } from "../data/site";
 import { Figure } from "../components/Figure";
 import { pad2 } from "../lib/utils";
 
@@ -47,31 +47,31 @@ export function About() {
       aria-labelledby="about-title"
       className="pt-24 md:pt-40"
     >
-      <SectionRule index="01" label="About" aside="Who I am" />
+      <SectionRule index="02" label="About" aside="Who I am" />
       <div className="frame">
         <Reveal>
           <h2 id="about-title" className="sr-only">
             About
           </h2>
-          <p className="mt-12 max-w-[26ch] font-display text-lede indent-[16.66%] tracking-[-0.01em] md:mt-20 md:max-w-[34ch] lg:text-[clamp(2.25rem,3.4vw,3.6rem)]">
+          <p className="mt-12 max-w-[26ch] font-display text-lede tracking-[-0.01em] md:mt-20 md:max-w-[34ch] lg:text-[clamp(2.25rem,3.4vw,3.6rem)]">
             {about.statement}
           </p>
         </Reveal>
         <div className="mt-20 grid grid-cols-12 gap-x-6 gap-y-14 md:mt-32">
-          {about.portrait.src && (
+          {site.heroPhoto.src && (
             <div className="col-span-12 sm:col-span-6 lg:col-span-4">
               <div className="lg:sticky lg:top-24">
                 <Reveal>
-                  <Figure {...about.portrait} ratio="4 / 5" index="Pl. 1" />
+                  <Figure {...site.heroPhoto} ratio="3 / 2" index="Pl. 1" />
                 </Reveal>
               </div>
             </div>
           )}
           <div
-            className={`col-span-12 ${about.portrait.src ? `lg:col-span-7 lg:col-start-6` : `lg:col-span-9 lg:col-start-4`}`}
+            className={`col-span-12 ${site.heroPhoto.src ? `lg:col-span-7 lg:col-start-6` : `lg:col-span-9 lg:col-start-4`}`}
           >
             <div
-              className={`space-y-6 text-lg leading-[1.6] text-fg-soft md:columns-2 md:gap-10 md:space-y-0 [&>*]:break-inside-avoid md:[&>*+*]:mt-6`}
+              className={`space-y-6 text-lg leading-[1.6] text-fg-soft max-w-[62ch] [&>*]:break-inside-avoid md:[&>*+*]:mt-6`}
             >
               {about.paragraphs.map((e, t) => (
                 <Reveal delay={t * 0.05} key={t}>

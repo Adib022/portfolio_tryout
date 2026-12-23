@@ -38,16 +38,5 @@ export const now = {
         },
       ],
     },
-    {
-      label: `Exploring`,
-      items: [
-        {
-          title: `[[An idea or question on your mind]]`,
-        },
-        {
-          title: `[[Nepal]]`,
-        },
-      ],
-    },
   ],
 };

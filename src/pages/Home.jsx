@@ -11,8 +11,8 @@ function Home() {
     (
       <>
         <Hero />
-        <About />
         <Work />
+        <About />
         <JournalPreview />
         <Now />
       </>

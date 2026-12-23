@@ -106,7 +106,7 @@ function ProjectPage() {
         </div>
       </header>
       <Reveal className="frame mt-16 md:mt-24" delay={0.5}>
-        <Figure {...t.cover} priority index="Fig. 1" sizes="100vw" />
+        {t.cover.src && <Figure {...t.cover} priority index="Fig. 1" sizes="100vw" />}
       </Reveal>
       {t.figures && t.figures.length > 0 && (
         <section aria-label="Key figures" className="frame mt-16 md:mt-24">
@@ -183,9 +183,6 @@ function ProjectPage() {
         )}
         <ProjectSection index="05" title="Outcomes">
           <Paragraphs items={t.outcomes} />
-        </ProjectSection>
-        <ProjectSection index="06" title="What I learned">
-          <Paragraphs items={t.learnings} />
         </ProjectSection>
         {t.links.length > 0 && (
           <ProjectSection index="07" title={`Links & resources`}>

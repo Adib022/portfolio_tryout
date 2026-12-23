@@ -3,7 +3,7 @@ export const site = {
   firstName: `Sadman`,
   lastName: `Adib`,
   initials: `SA`,
-  url: `https://portfolioadib-two.vercel.app/`,
+  url: `https://sadmanadibportfolio-two.vercel.app/`,
   role: `Mechanical Engineering undergraduate`,
   institution: `Bangladesh University of Engineering and Technology`,
   institutionShort: `BUET`,

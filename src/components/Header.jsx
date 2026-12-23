@@ -11,13 +11,13 @@ import { LocalClock } from "./LocalClock";
 
 export const navItems = [
   {
-    label: `About`,
-    to: `/#about`,
+    label: `Work`,
+    to: `/#work`,
     index: `01`,
   },
   {
-    label: `Work`,
-    to: `/#work`,
+    label: `About`,
+    to: `/#about`,
     index: `02`,
   },
   {
@@ -67,7 +67,7 @@ export function Header() {
           duration: 0.6,
           ease: easeHeader,
         }}
-        className="fixed inset-x-0 top-0 z-50 text-white mix-blend-difference"
+        className="fixed inset-x-0 top-0 z-50 text-fg"
       >
         <div className="frame flex items-center justify-between py-5 md:grid md:grid-cols-12 md:gap-6">
           <Link
