@@ -41,9 +41,9 @@ export function Footer() {
         <div>
           <h2
             id="contact-title"
-            className="text-[clamp(2.4rem,5.9vw,5.5rem)] font-semibold tracking-[-.055em] leading-none"
+            className="text-[clamp(2.4rem,5.9vw,5.5rem)] text-[#dbe6ec] font-semibold tracking-[-.055em] leading-none"
           >
-            Get in touch <ArrowIcon className="align-baseline" />
+            Get in touch <ArrowIcon className="align-baseline text-[#89bdb5]" />
           </h2>
           <p className="mt-5 max-w-[42ch] text-lg leading-snug">
             I’d love to hear about research opportunities, engineering projects
@@ -61,7 +61,7 @@ export function Footer() {
         </div>
         <div className="flex flex-col items-start gap-5 md:items-end">
           <a
-            className="rounded-full px-8 py-4 bg-ground text-fg font-medium text-lg motion-safe:transition-transform motion-safe:hover:-translate-y-1"
+            className="rounded-full px-8 py-4 bg-[#1c383d] border border-[#598b88] text-[#b5e1d9] hover:bg-[#25464b] font-medium text-lg motion-safe:transition-transform motion-safe:hover:-translate-y-1"
             href={"mailto:" + site.email}
           >
             Email me &nbsp;

@@ -556,11 +556,9 @@ figure > div {
   flex-wrap: wrap;
   gap: 2rem;
   border-radius: 1.5rem;
-  background: var(--color-signal);
-  color: var(--color-ground);
-}
-.contact-panel :focus-visible {
-  outline-color: var(--color-ground);
+  background: #101c26;
+  border: 1px solid #263b48;
+  color: var(--color-fg-soft);
 }
 @media (max-width: 767px) {
   .contact-panel {
